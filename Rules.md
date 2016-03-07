@@ -1,6 +1,6 @@
 # Available rules
 ## XR0001: All foreign keys should have an index that covers the foreign key
-In order to have good performance when joining tables, it is best to have an index that covers the foreign key. This makes sure the database has a index to use when joining.
+In order to have good performance when joining tables, it is best to have an index that covers the foreign key. This makes sure the database has an index to use when joining.
 
 ## XR0002: All tables should have a description
 Every table should have a description to make it clear what the table is for. This has several advantages:
