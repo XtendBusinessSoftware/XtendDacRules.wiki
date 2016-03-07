@@ -22,10 +22,12 @@ Do not leave around variables that are not used. This will confuse yourself or o
 
 ## XR0006: No unused parameter may exist
 Do not leave around parameter that are not used. This will confuse yourself or others in the future about the intended purpose of these parameter. Was it to be used for forgotten functionality or was it no longer needed, but you just forgot to remove it.
+
 _Note: There is currently a bug where it sees parameters of CLR stored procedures as unused_
 
 ## XR0007: All mandatory parameters must be filled in
 When calling a stored procedure, all mandatory parameters must be filled in or it will fail at runtime.
+
 _Note: There is currently a bug where it does not detect missing parameters if a stored procedure is called from another project_
 
 ## XR0008: Avoid setting concat_null_yields_null option to off
