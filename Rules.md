@@ -15,7 +15,7 @@ Every column should have a description to make it clear what the column is for. 
 * It helps as a reminder what the column was supposed to be used for
 
 ## XR0004: All procedures must set nocount
-If nocount is not set, the database will send back data about each sql statement that is executed. This is most of the time not what is wanted, but even if it is, it is better to explicitly set it.
+If nocount is not set, the database will send back a message showing the count of the number of rows affected by each Transact-SQL statement that is executed. This is most of the time not what is wanted, but even if it is, it is better to explicitly set it. See <https://msdn.microsoft.com/en-us/library/ms189837.aspx> for more information.
 
 ## XR0005: No unused variables may exist
 Do not leave around variables that are not used. This will confuse yourself or others in the future about the intended purpose of these variables. Was it to be used for forgotten functionality or was it no longer needed, but you just forgot to remove it.
